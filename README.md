@@ -24,6 +24,14 @@ Financial Dashboard/
 - **Dashboard Organization**: Structured measure folders and report pages
 - **Context-Based Filtering**: Advanced filtering using context parameters
 
+### Dashboard Pages
+1. **Data Health Checks** - Automated reconciliation and data quality validation
+2. **Executive Summary** - KPI dashboard with trend analysis and variances
+3. **Financial Statements** - Detailed P&L with budget comparison
+4. **Balance Sheet & Liquidity** - Balance sheet detail and financial ratios
+
+📸 **See the [Dashboard Screenshots](./docs/SCREENSHOTS.md) for a visual tour!**
+
 ## Requirements
 
 - **Power BI Desktop** (Latest version recommended)
@@ -71,9 +79,10 @@ Measures are organized in folders by category. When adding new measures:
 
 ## Documentation
 
-For detailed setup and configuration instructions, see:
-- `England_Analytics_Dashboard_Setup_Guide.pdf` (if included)
-- Financial Performance Dashboard Requirements Specification
+For detailed information about the dashboard:
+- **[FEATURES.md](./FEATURES.md)** - Comprehensive feature overview and technical details
+- **[docs/SCREENSHOTS.md](./docs/SCREENSHOTS.md)** - Visual tour with dashboard screenshots
+- **[England_Analytics_Dashboard_Setup_Guide.pdf](./docs/)** - Setup and configuration (if included)
 
 ## License
 
