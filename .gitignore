@@ -1,0 +1,58 @@
+# Power BI and local files
+*.pbix
+.pbix-workspace
+.pbiignore
+.pbi*
+
+# User-specific files
+.pbix-cache/
+.pbix-backup/
+*~
+
+# Local environment
+.env
+.env.local
+*.local
+
+# Cache and temp files
+.cache/
+.tmp/
+*.tmp
+Thumbs.db
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Python and development
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+env/
+
+# Node modules (if using JavaScript tools)
+node_modules/
+npm-debug.log
+
+# Build output
+build/
+dist/
+out/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+tmp/
+*.bak
